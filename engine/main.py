@@ -13,6 +13,8 @@ from registry.auth import require_identity
 from registry.resolver import DependencyCycleError, ResolutionError, parse_constraint, resolve
 from registry.storage import ArtifactError, NAME_RE, blob_path, store_upload
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Forge CI/CD and Artifact Registry")
 
 
